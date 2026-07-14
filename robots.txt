@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# GPTBot training permission is a separate business decision.
+# Sitemap URL must be updated when the production domain is confirmed.
+Sitemap: https://iforce.example/sitemap-index.xml
